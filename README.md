@@ -19,7 +19,7 @@ The problems are solved in various programming languages
 If you have any questions or suggestions, feel free to reach out:
 
 ```bash
-  Email: tahsin.ferdous3546@gmail.com
+  tahsin.ferdous3546@gmail.com
 ```
 
 
